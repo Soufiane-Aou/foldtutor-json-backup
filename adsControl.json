@@ -1,7 +1,7 @@
 {
   "ads_unites" : {
     "NetworkAds" : "applovin",
-    "dontShowAnyAds" : "true",
+    "dontShowAnyAds" : "false",
     "showInterstitial" : "true",
     "showRewarded" : "false",
     "showBanner" : "true"
